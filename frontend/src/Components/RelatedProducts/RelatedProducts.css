@@ -1,0 +1,82 @@
+.relatedproducts {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  min-height: 60vh;
+  padding: 2rem 5%;
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+
+.relatedproducts h1 {
+  color: #171717;
+  font-size: 50px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.relatedproducts hr {
+  width: 200px;
+  height: 6px;
+  border-radius: 10px;
+  background: #252525;
+  border: none;
+}
+
+.relatedproducts-item {
+  margin-top: 50px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  width: 100%;
+  max-width: 1200px;
+  padding: 0 1rem;
+  box-sizing: border-box;
+}
+
+/* Medium screens */
+@media (max-width: 900px) {
+  .relatedproducts h1 {
+    font-size: 40px;
+  }
+
+  .relatedproducts hr {
+    width: 150px;
+    height: 5px;
+  }
+
+  .relatedproducts-item {
+    gap: 20px;
+  }
+}
+
+/* Small tablets and large phones */
+@media (max-width: 600px) {
+  .relatedproducts h1 {
+    font-size: 32px;
+  }
+
+  .relatedproducts hr {
+    width: 120px;
+    height: 4px;
+  }
+
+  .relatedproducts-item {
+    gap: 15px;
+    margin-top: 30px;
+  }
+}
+
+/* Extra small phones */
+@media (max-width: 400px) {
+  .relatedproducts h1 {
+    font-size: 28px;
+  }
+
+  .relatedproducts hr {
+    width: 100px;
+    height: 3px;
+  }
+}
